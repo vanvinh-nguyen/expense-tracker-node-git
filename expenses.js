@@ -7,6 +7,16 @@ function getAllExpenses() {
     return expenses;
 }
 
+function addExpense(title, amount, category) {
+    const newItem = {
+        id: expenses.length + 1,
+        title: title,
+        amount: amount,
+        category: category
+    };
+    expenses.push(newItem);
+}
+
 function getTotalAmount() {
     let total = 0;
     for (let i = 0; i < expenses.length; i++) {
@@ -15,4 +25,4 @@ function getTotalAmount() {
     return total;
 }
 
-module.exports = { getAllExpenses, getTotalAmount };
+module.exports = { getAllExpenses, addExpense, getTotalAmount };
