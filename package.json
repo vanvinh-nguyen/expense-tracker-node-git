@@ -1,0 +1,9 @@
+{
+  "name": "expense-tracker-git",
+  "version": "1.0.0",
+  "description": "Ứng dụng CLI quản lý chi tiêu cá nhân thực hành Git & GitHub",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
