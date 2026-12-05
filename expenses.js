@@ -17,6 +17,16 @@ function addExpense(title, amount, category) {
     expenses.push(newItem);
 }
 
+function filterByCategory(category) {
+    const result = [];
+    for (let i = 0; i < expenses.length; i++) {
+        if (expenses[i].category === category) {
+            result.push(expenses[i]);
+        }
+    }
+    return result;
+}
+
 function getTotalAmount() {
     let total = 0;
     for (let i = 0; i < expenses.length; i++) {
@@ -25,4 +35,4 @@ function getTotalAmount() {
     return total;
 }
 
-module.exports = { getAllExpenses, addExpense, getTotalAmount };
+module.exports = { getAllExpenses, addExpense, filterByCategory, getTotalAmount };
